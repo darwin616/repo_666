@@ -2,7 +2,7 @@ a = 29
 b = 20
 c = 100 
 h = 23
-nombre = "ayuda, me equivoque de carrera"
+message = "ayuda, me equivoque de carrera"
 
 resultado= a%5
 resultado= resultado + b 
